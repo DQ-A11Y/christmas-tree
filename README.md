@@ -6,8 +6,8 @@
 
 ## 在线访问
 
-- 电脑 / 手机同一个链接：`https://YOUR-NAME.github.io/christmas-tree/`
-- 把 `YOUR-NAME` 换成你自己的 GitHub 用户名即可
+- 电脑 / 手机同一个链接：`https://DQ-A11Y.github.io/christmas-tree/`
+- 把 `DQ-A11Y` 换成你自己的 GitHub 用户名即可
 
 ## 手机上怎么用
 
@@ -78,7 +78,7 @@ python -m http.server 8080
 ## 部署到 GitHub Pages
 
 **手动**：仓库 `Settings` → `Pages` → Source 选 `Deploy from a branch` → Branch 选 `main`、目录选 `/ (root)` → `Save`。
-等一分钟左右，`https://YOUR-NAME.github.io/christmas-tree/` 生效。
+等一分钟左右，`https://DQ-A11Y.github.io/christmas-tree/` 生效。
 
 **脚本**：仓库根目录的 `publish-github.ps1` 会自动完成「建仓 → 上传文件 → 开启 Pages → 输出网址」：
 
